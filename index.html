@@ -1,15 +1,82 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
-<head>
-    <meta charset="UTF-8">
-    <title>测试网页</title>
-    <style>
-        body { font-family: sans-serif; text-align: center; margin-top: 50px; }
-        h1 { color: #0070f3; }
-    </style>
-</head>
-<body>
-    <h1>Hello World</h1>
-    <p>测试网页zf</p>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Sherry - 华为计费系统SE" />
+    <title>Sherry - 华为计费系统SE</title>
+    <link rel="stylesheet" href="/styles/main.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+      <div class="nav-inner">
+        <a href="#" class="nav-logo">张烨</a>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#about">关于我</a></li>
+          <li><a href="#skills">技能栈</a></li>
+          <li><a href="#projects">作品集</a></li>
+          <li><a href="#contact">联系我</a></li>
+        </ul>
+        <button class="nav-mobile-toggle" id="navToggle" aria-label="Toggle menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-content fade-in">
+        <div class="hero-greeting">
+          <span>👋</span>
+          <span>你好，我是</span>
+        </div>
+        <h1 class="hero-name">Sherry</h1>
+        <p class="hero-title">华为计费系统SE</p>
+        <p class="hero-desc">
+          20+年的资深SE,大学毕业就加入华为从事计费系统开发和SE相关的工作。
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="section-inner">
+        <div class="contact-grid">
+          <div class="fade-in">
+            <span class="section-label">联系我</span>
+            <h2 class="section-title">一起聊聊</h2>
+            <p class="section-desc" style="margin-bottom: 1rem;">
+              无论你有项目合作想法，还是单纯想聊聊天，都欢迎随时联系
+            </p>
+            <p style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.8;">
+              我目前开放技术咨询与合作，也乐意与同行交流华为计费系统相关的内容。你可以通过以下方式找到我，我会尽快回复。
+            </p>
+          </div>
+          <div class="contact-info fade-in">
+            <h3 style="font-size: 1.1rem; font-weight: 600; margin-bottom: 0.5rem;">保持联系</h3>
+            <div class="contact-item">
+              <div class="contact-icon">📧</div>
+              <div>
+                <div class="contact-item-label">Email</div>
+                <div class="contact-item-value">xianyang1981@163.com</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>&copy; 2026 Sherry. All rights reserved.</p>
+    </footer>
+
+    <script src="/script.js"></script>
+  </body>
 </html>
